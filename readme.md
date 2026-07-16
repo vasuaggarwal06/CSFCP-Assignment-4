@@ -7,6 +7,7 @@ It supports four operations:
 - Subtraction
 - Multiplication
 - Division
+- Percentage
 
 How to Run
 
